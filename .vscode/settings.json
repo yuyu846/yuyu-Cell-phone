@@ -32,7 +32,11 @@
     "*.css": "tailwindcss"
   },
   "[javascript]": {
+<<<<<<< HEAD
     "editor.defaultFormatter": "vscode.typescript-language-features"
+=======
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+>>>>>>> e0cca34b2292912ef0238c8c149d8408d776467e
   },
   "[typescript]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
